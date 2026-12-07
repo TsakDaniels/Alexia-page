@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071d2a" />
+    <meta
+      name="description"
+      content="MEDEKIS Pharmaceuticals — quality consulting, QA support and pharmaceutical business partnerships."
+    />
+    <title>Επικοινωνία / Contact | MEDEKIS Pharmaceuticals</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="MEDEKIS Pharmaceuticals home"
+      >
+        <span class="brand-mark">M</span>
+        <span class="brand-name">MEDEKIS<small>PHARMACEUTICALS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html"
+          ><span data-lang="el">Αρχική</span><span data-lang="en">Home</span></a
+        >
+        <a href="about.html"
+          ><span data-lang="el">Η εταιρεία</span
+          ><span data-lang="en">About</span></a
+        >
+        <a href="services.html"
+          ><span data-lang="el">Υπηρεσίες</span
+          ><span data-lang="en">Services</span></a
+        >
+        <a href="partnerships.html"
+          ><span data-lang="el">Συνεργασίες</span
+          ><span data-lang="en">Partnerships</span></a
+        >
+        <a href="contact.html"
+          ><span data-lang="el">Επικοινωνία</span
+          ><span data-lang="en">Contact</span></a
+        >
+      </nav>
+      <button
+        class="language-toggle"
+        type="button"
+        aria-label="Switch language"
+      >
+        <span data-lang="el">EN</span><span data-lang="en">ΕΛ</span>
+      </button>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </header>
+    <main class="page-content">
+      <section class="contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">
+            <span data-lang="el">ΕΠΙΚΟΙΝΩΝΙΑ</span
+            ><span data-lang="en">CONTACT</span>
+          </p>
+          <h1>
+            <span data-lang="el">Ας συζητήσουμε τις ανάγκες σας.</span
+            ><span data-lang="en">Let’s discuss what you need.</span>
+          </h1>
+          <p class="lead">
+            <span data-lang="el"
+              >Πείτε μας ποια εργασία θέλετε να αναλάβουμε, τι χρειάζεται η
+              ομάδα σας ή σε ποια αγορά αναζητάτε εμπορικό συνεργάτη.</span
+            ><span data-lang="en"
+              >Tell us about the work you need covered, the support your QA team
+              could use or the market where you are looking for a commercial
+              partner.</span
+            >
+          </p>
+          <h2>MEDEKIS Pharmaceuticals</h2>
+          <p>
+            <span data-lang="el"
+              >Χρησιμοποιήστε τη φόρμα για να μας στείλετε το αίτημά σας.</span
+            ><span data-lang="en">Use the form to send us your enquiry.</span>
+          </p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-field">
+            <label for="full-name"
+              ><span data-lang="el">Ονοματεπώνυμο</span
+              ><span data-lang="en">Full name</span></label
+            ><input
+              id="full-name"
+              name="fullName"
+              type="text"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="form-field">
+            <label for="company"
+              ><span data-lang="el">Εταιρεία</span
+              ><span data-lang="en">Company</span></label
+            ><input
+              id="company"
+              name="company"
+              type="text"
+              autocomplete="organization"
+            />
+          </div>
+          <div class="form-field">
+            <label for="country"
+              ><span data-lang="el">Χώρα</span
+              ><span data-lang="en">Country</span></label
+            ><input
+              id="country"
+              name="country"
+              type="text"
+              autocomplete="country-name"
+            />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="form-field">
+            <label for="interest"
+              ><span data-lang="el">Αντικείμενο ενδιαφέροντος</span
+              ><span data-lang="en">Area of interest</span></label
+            ><select id="interest" name="interest" required>
+              <option value="">
+                <span data-lang="el">Επιλέξτε</span
+                ><span data-lang="en">Select</span>
+              </option>
+              <option value="quality-consulting">
+                Quality consulting / Συμβουλευτική ποιότητας
+              </option>
+              <option value="qa-support">
+                Day-to-day QA support / Καθημερινή υποστήριξη QA
+              </option>
+              <option value="audit-readiness">
+                Audit and inspection readiness / Προετοιμασία για audits και
+                επιθεωρήσεις GMP
+              </option>
+              <option value="supplier-audits">
+                Supplier qualification and audits / Αξιολόγηση και επιθεώρηση
+                προμηθευτών
+              </option>
+              <option value="pqr">
+                PQRs and trend analysis / PQR και ανάλυση τάσεων
+              </option>
+              <option value="brokerage">
+                Commercial brokerage / Εμπορική διαμεσολάβηση
+              </option>
+              <option value="other">Other / Άλλο</option>
+            </select>
+          </div>
+          <div class="form-field form-field-full">
+            <label for="message"
+              ><span data-lang="el">Μήνυμα</span
+              ><span data-lang="en">Message</span></label
+            ><textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button class="submit-button" type="submit">
+            <span data-lang="el">Αποστολή μηνύματος</span
+            ><span data-lang="en">Send message</span
+            ><span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note">
+            <span data-lang="el"
+              >Η φόρμα χρειάζεται σύνδεση με υπηρεσία αποστολής email πριν τεθεί
+              σε λειτουργία.</span
+            ><span data-lang="en"
+              >The form needs to be connected to an email service before it can
+              send messages.</span
+            >
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">MEDEKIS<small>PHARMACEUTICALS</small></span>
+      </a>
+      <p>
+        <span data-lang="el">Συμβουλευτική ποιότητας και υποστήριξη QA.</span>
+        <span data-lang="en">Quality consulting and QA support.</span>
+      </p>
+      <small
+        >© <span class="current-year">2026</span> MEDEKIS Pharmaceuticals</small
+      >
+    </footer>
+  </body>
+</html>
