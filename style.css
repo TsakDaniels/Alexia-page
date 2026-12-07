@@ -127,29 +127,6 @@ p {
    03. HEADER, LOGO AND NAVIGATION
    ========================================================= */
 
-/* Dark header shared by all pages */
-.site-header {
-     display: flex;
-    min-height: var(--header-height);
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    padding: 1px var(--page-padding);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-
-    border-bottom: 1px solid rgba(7, 29, 42, 0.08);
-    color: var(--text-dark);
-}
-
-/* Logo layout */
-.brand {
-    display: inline-flex;
-    flex-shrink: 0;
-    align-items: center;
-    gap: 9px;
-    color: var(--navy);
-}
 
 /* Temporary typographic logo mark.
    Replace this with the official logo image when available. */
@@ -183,9 +160,38 @@ p {
     letter-spacing: 0.2em;
 }
 
+/* Dark navy header shared by all pages */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    min-height: var(--header-height);
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 1px var(--page-padding);
+
+    background: var(--navy);
+    color: var(--text-light);
+
+    border-bottom: 1px solid var(--border-dark);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+/* Logo layout */
+.brand {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 9px;
+    color: var(--ivory);
+}
+
 /* Main navigation links */
 .main-nav {
-     display: flex;
+    display: flex;
     flex: 1;
     align-items: center;
     justify-content: center;
@@ -196,7 +202,7 @@ p {
 .main-nav a {
     position: relative;
     padding: 8px 0;
-    color: var(--text-dark);
+    color: #ffffff;
     font-size: 0.78rem;
     font-weight: 600;
     transition: color 0.2s ease;
@@ -218,12 +224,22 @@ p {
 
 .main-nav a:hover,
 .main-nav a:focus-visible {
-    color: var(--ivory);
+    color: var(--gold-light);
 }
 
 .main-nav a:hover::after,
 .main-nav a:focus-visible::after {
     transform: scaleX(1);
+}
+
+/* Mobile menu button */
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1.6rem;
 }
 
 /* Language switch button in the upper-right area */
@@ -250,20 +266,6 @@ p {
     border-color: rgba(182, 154, 105, 0.65);
 }
 
-/* Mobile menu button is hidden on desktop */
-.menu-toggle {
-    display: none;
-    border: 0;
-    background: transparent;
-    color: var(--navy);
-    cursor: pointer;
-    font-size: 1.6rem;
-}
-
-.main-nav a:hover,
-.main-nav a:focus-visible {
-    color: var(--gold);
-}
 
 
 
@@ -871,8 +873,18 @@ body.lang-en [data-lang="el"] {
     }
 
     .main-nav.is-open {
-        display: flex;
-    }
+    display: flex;
+    background: var(--navy);
+}
+
+.main-nav a {
+    color: #ffffff;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+    color: var(--gold-light);
+}
 
     .main-nav a {
         padding: 12px 2px;
@@ -1048,91 +1060,26 @@ textarea:focus-visible {
 }
 
 
-/* FIXED GLASS NAVBAR */
-.site-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-
-    display: flex;
-    min-height: var(--header-height);
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    padding: 16px var(--page-padding);
-
-    background: rgba(255, 255, 255, 0.115);
-    -webkit-backdrop-filter: blur(16px) saturate(160%);
-    backdrop-filter: blur(16px) saturate(160%);
-
-    border-bottom: 1px solid rgba(7, 29, 42, 0.08);
-    color: var(--navy);
+/* Official MEDEKIS logo */
+.brand-logo {
+    display: block;
+    width: 180px;
+    height: auto;
+    object-fit: contain;
 }
 
-
-.site-header .brand {
-    color: var(--navy);
+/* Logo in the footer */
+.brand-footer .brand-logo {
+    width: 220px;
 }
 
-.site-header .brand-name {
-    color: var(--navy);
-}
-
-.site-header .brand-name small {
-    color: var(--gold);
-}
-
-.site-header .main-nav a {
-    color: var(--navy);
-}
-
-.site-header .main-nav a:hover,
-.site-header .main-nav a:focus-visible {
-    color: var(--gold);
-}
-
-.site-header .menu-toggle {
-    color: var(--navy);
-}
-
-/* Dark navigation text */
-.brand,
-.brand-name,
-.main-nav a,
-.menu-toggle {
-    color: var(--navy) !important;
-}
-
-.brand-name small {
-    color: var(--gold) !important;
-}
-
-.main-nav {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    margin-left: 0;
-}
-
-/* Leave space for the fixed navbar inside page content */
-.hero,
-.page-hero,
-.page-heading,
-.contact-layout {
-    scroll-margin-top: var(--header-height);
-}
-
-/* Mobile adjustments */
+/* Smaller logo on mobile */
 @media (max-width: 760px) {
-    .main-nav {
-        display: none;
+    .brand-logo {
+        width: 145px;
     }
 
-    .main-nav.is-open {
-        display: flex;
-        background: rgba(255, 255, 255, 0.94);
-        backdrop-filter: blur(18px);
-        -webkit-backdrop-filter: blur(18px);
+    .brand-footer .brand-logo {
+        width: 190px;
     }
 }
-
