@@ -1083,3 +1083,36 @@ textarea:focus-visible {
         width: 190px;
     }
 }
+
+.co-founders {
+    width: 100%;
+    border-top: 1px solid #ddd8ce;
+    padding-top: 20px;
+}
+
+.co-founders .eyebrow {
+    margin-bottom: 22px;
+}
+
+.founders-names {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.founders-names h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .founders-names h3 {
+        font-size: 16px;
+    }
+
+    .founders-names {
+        gap: 15px;
+    }
+}
